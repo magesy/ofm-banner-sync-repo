@@ -7,6 +7,7 @@
 n8n then upserts to Braze catalog `web_banners` and prunes banners that left the page.
 Schedule this with Windows Task Scheduler (or any always-on host) once a day.
 """
+import json
 import os
 import sys
 import time
@@ -21,8 +22,12 @@ import scrape_banners as sb
 import sync_to_braze as sbz
 
 WEBHOOK = "https://wf-automate.ofm.co.th/webhook/web-banners-sync"
-# GitHub Actions: token comes from the WEBHOOK_TOKEN secret. Local PC: from the API-Key folder.
-TOKEN = os.environ.get("WEBHOOK_TOKEN") or (Path(r"H:\My Drive\OFM - Mage\API-Key\web-banners-webhook-token.txt")).read_text().strip()
+TOKEN_FILE = Path(r"H:\My Drive\OFM - Mage\API-Key\web-banners-webhook-token.txt")
+
+
+def get_token():
+    """Webhook token: env WEBHOOK_TOKEN, else the API-Key folder on the PC (only needed when posting)."""
+    return os.environ.get("WEBHOOK_TOKEN") or TOKEN_FILE.read_text().strip()
 HOME = "https://www.ofm.co.th/"
 PROMOS = "https://www.ofm.co.th/promotions/"
 # Static landing pages: one banner each, no link on the image -> use the page itself as link_url
@@ -50,6 +55,14 @@ def category_urls():
 def main():
     args = sys.argv[1:]
     dry = "--dry-run" in args
+    out_file = args[args.index("--out") + 1] if "--out" in args else None  # write JSON instead of posting
+    collected, old_pages = {}, {}
+    if out_file:
+        try:
+            old_pages = {p["label"]: p for p in json.loads(Path(out_file).read_text(encoding="utf-8"))["pages"]}
+        except Exception:
+            old_pages = {}
+    token = None if (dry or out_file) else get_token()
     only = None
     if "--only" in args:
         only = set(args[args.index("--only") + 1].split(","))
@@ -69,6 +82,8 @@ def main():
         except Exception as e:  # keep going; a failed page must not wipe anything
             print(label, "SCRAPE FAILED", type(e).__name__, e)
             failed += 1
+            if label in old_pages:  # keep yesterday's data so nothing gets pruned by mistake
+                collected[label] = old_pages[label]
             continue
         if (url, poll, label) in EXTRA_PAGES:
             for it in items:
@@ -81,14 +96,27 @@ def main():
         if dry:
             print(label, len(items), "banners (dry-run)")
             continue
+        if out_file:
+            collected[label] = {"label": label, **payload}
+            print(label, len(items), "banners -> collected")
+            continue
         for attempt in range(1, 5):  # the n8n edge sometimes answers 503 on the first call
-            r = requests.post(WEBHOOK, json=payload, headers={"X-Banner-Token": TOKEN}, timeout=60)
+            r = requests.post(WEBHOOK, json=payload, headers={"X-Banner-Token": token}, timeout=60)
             if r.status_code < 500:
                 break
             time.sleep(5 * attempt)
         print(label, len(items), "banners ->", r.status_code, f"(attempt {attempt})")
         failed += r.status_code >= 300
         time.sleep(1)
+    if out_file:
+        if only:  # partial run: keep the other pages from the existing file
+            for k, v in old_pages.items():
+                collected.setdefault(k, v)
+        Path(out_file).parent.mkdir(parents=True, exist_ok=True)
+        Path(out_file).write_text(json.dumps(
+            {"generated_at": now, "pages": list(collected.values())}, ensure_ascii=False, indent=1, sort_keys=True),
+            encoding="utf-8")
+        print("wrote", out_file, "pages:", len(collected), "banners:", sum(len(v["items"]) for v in collected.values()))
     sys.exit(1 if failed else 0)
 
 

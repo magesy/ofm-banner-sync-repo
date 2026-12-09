@@ -1,16 +1,22 @@
-name: Sync ofm.co.th banners to Braze catalog
+name: Scrape ofm.co.th banners to data/banners.json
+
+# GitHub only READS the website and saves the result in this repo (data/banners.json).
+# n8n then pulls that file by itself and updates the Braze catalog (n8n is not reachable from GitHub).
 
 on:
   schedule:
     - cron: "0 23 * * *"   # 23:00 UTC = 06:00 Bangkok, every day
   workflow_dispatch: {}     # manual run button in the Actions tab
 
+permissions:
+  contents: write
+
 concurrency:
-  group: web-banners-sync
+  group: web-banners-scrape
   cancel-in-progress: false
 
 jobs:
-  sync:
+  scrape:
     runs-on: ubuntu-latest
     timeout-minutes: 45
     steps:
@@ -23,8 +29,20 @@ jobs:
       - name: Install dependencies (uses the Chrome preinstalled on the runner)
         run: pip install -r requirements.txt
 
-      - name: Scrape ofm.co.th and post to n8n webhook
+      - name: Scrape ofm.co.th into data/banners.json
         env:
-          WEBHOOK_TOKEN: ${{ secrets.WEBHOOK_TOKEN }}
           PYTHONIOENCODING: utf-8
-        run: python run_daily.py
+        run: python run_daily.py --out data/banners.json
+
+      - name: Commit changed data
+        if: always()
+        run: |
+          git config user.name "banner-sync"
+          git config user.email "banner-sync@users.noreply.github.com"
+          git add data/banners.json
+          if git diff --cached --quiet; then
+            echo "No change in banners."
+          else
+            git commit -m "Update banners $(date -u +%Y-%m-%dT%H:%MZ)"
+            git push
+          fi

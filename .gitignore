@@ -1,5 +1,6 @@
 __pycache__/
 *.json
+!data/banners.json
 *.txt
 !requirements.txt
 .env
