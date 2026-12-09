@@ -1,0 +1,30 @@
+name: Sync ofm.co.th banners to Braze catalog
+
+on:
+  schedule:
+    - cron: "0 23 * * *"   # 23:00 UTC = 06:00 Bangkok, every day
+  workflow_dispatch: {}     # manual run button in the Actions tab
+
+concurrency:
+  group: web-banners-sync
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies (uses the Chrome preinstalled on the runner)
+        run: pip install -r requirements.txt
+
+      - name: Scrape ofm.co.th and post to n8n webhook
+        env:
+          WEBHOOK_TOKEN: ${{ secrets.WEBHOOK_TOKEN }}
+          PYTHONIOENCODING: utf-8
+        run: python run_daily.py

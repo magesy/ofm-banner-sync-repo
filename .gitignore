@@ -1,0 +1,5 @@
+__pycache__/
+*.json
+*.txt
+!requirements.txt
+.env
