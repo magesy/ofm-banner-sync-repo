@@ -39,7 +39,7 @@ jobs:
         run: |
           git config user.name "banner-sync"
           git config user.email "banner-sync@users.noreply.github.com"
-          git add data/banners.json
+          git add data/
           if git diff --cached --quiet; then
             echo "No change in banners."
           else
