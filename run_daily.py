@@ -19,6 +19,7 @@ import requests
 from playwright.sync_api import sync_playwright
 
 import scrape_banners as sb
+import scrape_coupons as sc
 import sync_to_braze as sbz
 
 WEBHOOK = "https://wf-automate.ofm.co.th/webhook/web-banners-sync"
@@ -108,6 +109,25 @@ def main():
         print(label, len(items), "banners ->", r.status_code, f"(attempt {attempt})")
         failed += r.status_code >= 300
         time.sleep(1)
+    if out_file and (not only or "coupons-platform" in only):
+        coupons_file = Path(out_file).with_name("coupons.json")
+        try:
+            old_c = json.loads(coupons_file.read_text(encoding="utf-8")).get("coupons", [])
+        except Exception:
+            old_c = []
+        try:
+            coupons = sc.scrape_coupons("Platform")
+        except Exception as e:
+            print("coupons-platform SCRAPE FAILED", type(e).__name__, e)
+            coupons, failed = [], failed + 1
+        if not coupons:  # empty = maybe a failed load: keep yesterday's coupons rather than wipe them
+            print("coupons-platform 0 coupons -> keeping previous file content")
+            coupons = old_c
+        else:
+            print("coupons-platform", len(coupons), "coupons -> collected")
+        coupons_file.parent.mkdir(parents=True, exist_ok=True)
+        coupons_file.write_text(json.dumps({"generated_at": now, "coupons": coupons},
+                                           ensure_ascii=False, indent=1, sort_keys=True), encoding="utf-8")
     if out_file:
         if only:  # partial run: keep the other pages from the existing file
             for k, v in old_pages.items():
