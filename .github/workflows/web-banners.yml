@@ -5,7 +5,7 @@ name: Scrape ofm.co.th banners to data/banners.json
 
 on:
   schedule:
-    - cron: "0 23 * * *"   # 23:00 UTC = 06:00 Bangkok, every day
+    - cron: "17 22 * * *"  # 22:17 UTC = 05:17 Bangkok, every day (off the top of the hour: fewer skipped runs)
   workflow_dispatch: {}     # manual run button in the Actions tab
 
 permissions:
