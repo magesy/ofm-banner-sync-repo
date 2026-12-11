@@ -19,6 +19,7 @@ import requests
 from playwright.sync_api import sync_playwright
 
 import scrape_banners as sb
+import scrape_blog as sbl
 import scrape_coupons as sc
 import sync_to_braze as sbz
 
@@ -128,6 +129,25 @@ def main():
         coupons_file.parent.mkdir(parents=True, exist_ok=True)
         coupons_file.write_text(json.dumps({"generated_at": now, "coupons": coupons},
                                            ensure_ascii=False, indent=1, sort_keys=True), encoding="utf-8")
+    if out_file and (not only or "blog" in only):
+        blog_file = Path(out_file).with_name("blog.json")
+        try:
+            old_b = json.loads(blog_file.read_text(encoding="utf-8")).get("posts", [])
+        except Exception:
+            old_b = []
+        try:
+            posts = sbl.scrape_blog(3, now)
+        except Exception as e:
+            print("blog SCRAPE FAILED", type(e).__name__, e)
+            posts, failed = [], failed + 1
+        if len(posts) < 3:  # fewer than 3 = maybe a failed load: keep the previous file content
+            print("blog", len(posts), "posts -> keeping previous file content")
+            posts = old_b
+        else:
+            print("blog", len(posts), "posts -> collected")
+        blog_file.parent.mkdir(parents=True, exist_ok=True)
+        blog_file.write_text(json.dumps({"generated_at": now, "posts": posts},
+                                        ensure_ascii=False, indent=1, sort_keys=True), encoding="utf-8")
     if out_file:
         if only:  # partial run: keep the other pages from the existing file
             for k, v in old_pages.items():
