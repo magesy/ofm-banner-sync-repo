@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T02:43:46.000",
+ "generated_at": "2027-01-02T02:41:29.000",
  "pages": [
   {
    "items": [
@@ -14,7 +14,7 @@
      "placement": "Hero_Banner",
      "position": 1,
      "start_date": "2026-12-31T00:00:00.000",
-     "updated_at": "2027-01-01T02:43:46.000"
+     "updated_at": "2027-01-02T02:41:29.000"
     },
     {
      "campaign_name": "HP|Hero_Banner|2|Category-Campaign_paper_Hero_2_1-31jan27|31/12/26_31/01/27",
@@ -27,7 +27,7 @@
      "placement": "Hero_Banner",
      "position": 2,
      "start_date": "2026-12-31T00:00:00.000",
-     "updated_at": "2027-01-01T02:43:46.000"
+     "updated_at": "2027-01-02T02:41:29.000"
     },
     {
      "campaign_name": "HP|Hero_Banner|3|Category-Campaign_cleaning_Hero_3_1-17jan27|31/12/26_17/01/27",
@@ -40,7 +40,7 @@
      "placement": "Hero_Banner",
      "position": 3,
      "start_date": "2026-12-31T00:00:00.000",
-     "updated_at": "2027-01-01T02:43:46.000"
+     "updated_at": "2027-01-02T02:41:29.000"
     },
     {
      "campaign_name": "HP|Hero_Banner|4|Category-Campaign_printer-ink-toner_Hero_4_1-31jan27|31/12/26_31/01/27",
@@ -53,7 +53,7 @@
      "placement": "Hero_Banner",
      "position": 4,
      "start_date": "2026-12-31T00:00:00.000",
-     "updated_at": "2027-01-01T02:43:46.000"
+     "updated_at": "2027-01-02T02:41:29.000"
     },
     {
      "campaign_name": "HP|Hero_Banner|5|Category-Campaign_small-app_Hero_5_1-31jan27|31/12/26_31/01/27",
@@ -66,7 +66,7 @@
      "placement": "Hero_Banner",
      "position": 5,
      "start_date": "2026-12-31T00:00:00.000",
-     "updated_at": "2027-01-01T02:43:46.000"
+     "updated_at": "2027-01-02T02:41:29.000"
     },
     {
      "campaign_name": "HP|Hero_Banner|6|Corporate-Campaign_thai-save-thai_Hero_6_1-31jan27|31/12/26_31/01/27",
@@ -79,7 +79,7 @@
      "placement": "Hero_Banner",
      "position": 6,
      "start_date": "2026-12-31T00:00:00.000",
-     "updated_at": "2027-01-01T02:43:46.000"
+     "updated_at": "2027-01-02T02:41:29.000"
     },
     {
      "campaign_name": "HP|Hero_Banner|7|Corporate-Campaign_stop-delivery_Hero_10_29dec26-3jan27|28/12/26_03/01/27",
@@ -92,7 +92,7 @@
      "placement": "Hero_Banner",
      "position": 7,
      "start_date": "2026-12-28T00:00:00.000",
-     "updated_at": "2027-01-01T02:43:46.000"
+     "updated_at": "2027-01-02T02:41:29.000"
     },
     {
      "campaign_name": "HP|Sub_Banner|1|Category-Campaign_furniture-furradec_Sub_1_1-15jan27|31/12/26_15/01/27",
@@ -105,7 +105,7 @@
      "placement": "Sub_Banner",
      "position": 1,
      "start_date": "2026-12-31T00:00:00.000",
-     "updated_at": "2027-01-01T02:43:46.000"
+     "updated_at": "2027-01-02T02:41:29.000"
     },
     {
      "campaign_name": "HP|Sub_Banner|2|Category-Campaign_pm25_Sub_2_1-31jan27|31/12/26_31/01/27",
@@ -118,7 +118,7 @@
      "placement": "Sub_Banner",
      "position": 2,
      "start_date": "2026-12-31T00:00:00.000",
-     "updated_at": "2027-01-01T02:43:46.000"
+     "updated_at": "2027-01-02T02:41:29.000"
     },
     {
      "campaign_name": "HP|Slide_Banner|1|Category-Campaign_office-supplies_Slide_1_1-31jan27|31/12/26_31/01/27",
@@ -131,7 +131,7 @@
      "placement": "Slide_Banner",
      "position": 1,
      "start_date": "2026-12-31T00:00:00.000",
-     "updated_at": "2027-01-01T02:43:46.000"
+     "updated_at": "2027-01-02T02:41:29.000"
     },
     {
      "campaign_name": "HP|Slide_Banner|2|Category-Campaign_writing_Slide_2_1-31jan27|31/12/26_31/01/27",
@@ -144,7 +144,7 @@
      "placement": "Slide_Banner",
      "position": 2,
      "start_date": "2026-12-31T00:00:00.000",
-     "updated_at": "2027-01-01T02:43:46.000"
+     "updated_at": "2027-01-02T02:41:29.000"
     },
     {
      "campaign_name": "HP|Slide_Banner|3|Category-Campaign_com-acc_Slide_3_1-31jan27|31/12/26_31/01/27",
@@ -157,7 +157,7 @@
      "placement": "Slide_Banner",
      "position": 3,
      "start_date": "2026-12-31T00:00:00.000",
-     "updated_at": "2027-01-01T02:43:46.000"
+     "updated_at": "2027-01-02T02:41:29.000"
     },
     {
      "campaign_name": "HP|Slide_Banner|4|Category-Campaign_oa-batteries_Slide_4_1-31jan27|31/12/26_31/01/27",
@@ -170,7 +170,7 @@
      "placement": "Slide_Banner",
      "position": 4,
      "start_date": "2026-12-31T00:00:00.000",
-     "updated_at": "2027-01-01T02:43:46.000"
+     "updated_at": "2027-01-02T02:41:29.000"
     },
     {
      "campaign_name": "HP|Slide_Banner|5|Category-Campaign_oa-plug_Slide_5_1-31jan27|31/12/26_31/01/27",
@@ -183,7 +183,7 @@
      "placement": "Slide_Banner",
      "position": 5,
      "start_date": "2026-12-31T00:00:00.000",
-     "updated_at": "2027-01-01T02:43:46.000"
+     "updated_at": "2027-01-02T02:41:29.000"
     },
     {
      "campaign_name": "HP|Slide_Banner|6|Category-Campaign_oa-shredder_Slide_6_1-31jan27|31/12/26_31/01/27",
@@ -196,7 +196,7 @@
      "placement": "Slide_Banner",
      "position": 6,
      "start_date": "2026-12-31T00:00:00.000",
-     "updated_at": "2027-01-01T02:43:46.000"
+     "updated_at": "2027-01-02T02:41:29.000"
     },
     {
      "campaign_name": "HP|1|Partnership_Business-Partner_Special_1_1jan-31dec27|31/12/26_31/12/27",
@@ -209,7 +209,7 @@
      "placement": "Special_Banner",
      "position": 1,
      "start_date": "2026-12-31T00:00:00.000",
-     "updated_at": "2027-01-01T02:43:46.000"
+     "updated_at": "2027-01-02T02:41:29.000"
     },
     {
      "campaign_name": "HP|2|Partnership_Privilege-Banner_Special_2_1jan-31dec27|31/12/26_31/12/27",
@@ -222,7 +222,7 @@
      "placement": "Special_Banner",
      "position": 2,
      "start_date": "2026-12-31T00:00:00.000",
-     "updated_at": "2027-01-01T02:43:46.000"
+     "updated_at": "2027-01-02T02:41:29.000"
     },
     {
      "campaign_name": "HP|Footer_Banner|1|Footer_OFM-Biz-New|20/04/25_31/12/27",
@@ -235,7 +235,7 @@
      "placement": "Footer_Banner",
      "position": 1,
      "start_date": "2025-04-20T00:00:00.000",
-     "updated_at": "2027-01-01T02:43:46.000"
+     "updated_at": "2027-01-02T02:41:29.000"
     },
     {
      "campaign_name": "HP|Footer_Banner|2|Footer_OFM-Plus|31/12/21_31/12/27",
@@ -248,7 +248,7 @@
      "placement": "Footer_Banner",
      "position": 2,
      "start_date": "2021-12-31T00:00:00.000",
-     "updated_at": "2027-01-01T02:43:46.000"
+     "updated_at": "2027-01-02T02:41:29.000"
     },
     {
      "campaign_name": "HP|Footer_Banner|3|Corporate-Campaign_ofm-catalog-2027_Footer_2_1jan-31dec27|24/12/26_31/12/27",
@@ -261,7 +261,7 @@
      "placement": "Footer_Banner",
      "position": 3,
      "start_date": "2026-12-24T00:00:00.000",
-     "updated_at": "2027-01-01T02:43:46.000"
+     "updated_at": "2027-01-02T02:41:29.000"
     },
     {
      "campaign_name": "HP|Footer_Banner|4|footer-ofmmemberrewards-3|29/06/24_31/12/27",
@@ -274,7 +274,7 @@
      "placement": "Footer_Banner",
      "position": 4,
      "start_date": "2024-06-29T00:00:00.000",
-     "updated_at": "2027-01-01T02:43:46.000"
+     "updated_at": "2027-01-02T02:41:29.000"
     },
     {
      "campaign_name": "HP|1|online-Package_toshino_official-store-banner|14/05/25_31/12/29",
@@ -287,7 +287,7 @@
      "placement": "Brand_Banner",
      "position": 1,
      "start_date": "2025-05-14T00:00:00.000",
-     "updated_at": "2027-01-01T02:43:46.000"
+     "updated_at": "2027-01-02T02:41:29.000"
     }
    ],
    "label": "home",
@@ -304,7 +304,7 @@
      "page": "/promotions/",
      "placement": "Promotion_Campaign",
      "position": 1,
-     "updated_at": "2027-01-01T02:43:46.000"
+     "updated_at": "2027-01-02T02:41:29.000"
     },
     {
      "campaign_name": "mkp-store-phone-tablet",
@@ -315,7 +315,7 @@
      "page": "/promotions/",
      "placement": "Promotion_Campaign",
      "position": 2,
-     "updated_at": "2027-01-01T02:43:46.000"
+     "updated_at": "2027-01-02T02:41:29.000"
     },
     {
      "campaign_name": "instory-cleaning",
@@ -326,7 +326,7 @@
      "page": "/promotions/",
      "placement": "Promotion_Campaign",
      "position": 3,
-     "updated_at": "2027-01-01T02:43:46.000"
+     "updated_at": "2027-01-02T02:41:29.000"
     },
     {
      "campaign_name": "instory-printer-ink-toner",
@@ -337,7 +337,7 @@
      "page": "/promotions/",
      "placement": "Promotion_Campaign",
      "position": 4,
-     "updated_at": "2027-01-01T02:43:46.000"
+     "updated_at": "2027-01-02T02:41:29.000"
     },
     {
      "campaign_name": "instory-computer-computerdevice",
@@ -348,7 +348,7 @@
      "page": "/promotions/",
      "placement": "Promotion_Campaign",
      "position": 5,
-     "updated_at": "2027-01-01T02:43:46.000"
+     "updated_at": "2027-01-02T02:41:29.000"
     },
     {
      "campaign_name": "sme-save-pack-packaging",
@@ -359,7 +359,7 @@
      "page": "/promotions/",
      "placement": "Promotion_Campaign",
      "position": 6,
-     "updated_at": "2027-01-01T02:43:46.000"
+     "updated_at": "2027-01-02T02:41:29.000"
     },
     {
      "campaign_name": "instory-new-item-furniture",
@@ -370,7 +370,7 @@
      "page": "/promotions/",
      "placement": "Promotion_Campaign",
      "position": 7,
-     "updated_at": "2027-01-01T02:43:46.000"
+     "updated_at": "2027-01-02T02:41:29.000"
     },
     {
      "campaign_name": "installments-by-skus-mkp-1sep-31dec24",
@@ -382,7 +382,7 @@
      "page": "/promotions/",
      "placement": "Promotion_Campaign",
      "position": 8,
-     "updated_at": "2027-01-01T02:43:46.000"
+     "updated_at": "2027-01-02T02:41:29.000"
     },
     {
      "campaign_name": "smart-retail-solution",
@@ -393,7 +393,7 @@
      "page": "/promotions/",
      "placement": "Promotion_Campaign",
      "position": 9,
-     "updated_at": "2027-01-01T02:43:46.000"
+     "updated_at": "2027-01-02T02:41:29.000"
     },
     {
      "campaign_name": "instory-best-seller",
@@ -404,7 +404,7 @@
      "page": "/promotions/",
      "placement": "Promotion_Campaign",
      "position": 10,
-     "updated_at": "2027-01-01T02:43:46.000"
+     "updated_at": "2027-01-02T02:41:29.000"
     },
     {
      "campaign_name": "bu-campaign-tops-care-tops-vita-16nov-31dec24",
@@ -416,7 +416,7 @@
      "page": "/promotions/",
      "placement": "Promotion_Campaign",
      "position": 11,
-     "updated_at": "2027-01-01T02:43:46.000"
+     "updated_at": "2027-01-02T02:41:29.000"
     },
     {
      "campaign_name": "green-product-cleaning-product",
@@ -427,7 +427,7 @@
      "page": "/promotions/",
      "placement": "Promotion_Campaign",
      "position": 12,
-     "updated_at": "2027-01-01T02:43:46.000"
+     "updated_at": "2027-01-02T02:41:29.000"
     },
     {
      "campaign_name": "green-product-paper",
@@ -438,7 +438,7 @@
      "page": "/promotions/",
      "placement": "Promotion_Campaign",
      "position": 13,
-     "updated_at": "2027-01-01T02:43:46.000"
+     "updated_at": "2027-01-02T02:41:29.000"
     },
     {
      "campaign_name": "price-guarantee",
@@ -449,7 +449,7 @@
      "page": "/promotions/",
      "placement": "Promotion_Campaign",
      "position": 14,
-     "updated_at": "2027-01-01T02:43:46.000"
+     "updated_at": "2027-01-02T02:41:29.000"
     },
     {
      "campaign_name": "ofm-master-cleaning-supplies-business-size-s",
@@ -460,7 +460,7 @@
      "page": "/promotions/",
      "placement": "Promotion_Campaign",
      "position": 15,
-     "updated_at": "2027-01-01T02:43:46.000"
+     "updated_at": "2027-01-02T02:41:29.000"
     },
     {
      "campaign_name": "ofm-master-cleaning-supplies-cleaning-prooduct",
@@ -471,7 +471,7 @@
      "page": "/promotions/",
      "placement": "Promotion_Campaign",
      "position": 16,
-     "updated_at": "2027-01-01T02:43:46.000"
+     "updated_at": "2027-01-02T02:41:29.000"
     },
     {
      "campaign_name": "ofm-master-cleaning-supplies-business-size-xl",
@@ -482,7 +482,7 @@
      "page": "/promotions/",
      "placement": "Promotion_Campaign",
      "position": 17,
-     "updated_at": "2027-01-01T02:43:46.000"
+     "updated_at": "2027-01-02T02:41:29.000"
     },
     {
      "campaign_name": "ofm-master-cleaning-supplies-cleaning-machine",
@@ -493,7 +493,7 @@
      "page": "/promotions/",
      "placement": "Promotion_Campaign",
      "position": 18,
-     "updated_at": "2027-01-01T02:43:46.000"
+     "updated_at": "2027-01-02T02:41:29.000"
     },
     {
      "campaign_name": "ofm-master-cleaning-supplies-business-size-l",
@@ -504,7 +504,7 @@
      "page": "/promotions/",
      "placement": "Promotion_Campaign",
      "position": 19,
-     "updated_at": "2027-01-01T02:43:46.000"
+     "updated_at": "2027-01-02T02:41:29.000"
     },
     {
      "campaign_name": "ofm-master-cleaning-supplies-business-size-m",
@@ -515,7 +515,7 @@
      "page": "/promotions/",
      "placement": "Promotion_Campaign",
      "position": 20,
-     "updated_at": "2027-01-01T02:43:46.000"
+     "updated_at": "2027-01-02T02:41:29.000"
     },
     {
      "campaign_name": "ofm-master-cleaning-supplies-air-fresheners",
@@ -526,7 +526,7 @@
      "page": "/promotions/",
      "placement": "Promotion_Campaign",
      "position": 21,
-     "updated_at": "2027-01-01T02:43:46.000"
+     "updated_at": "2027-01-02T02:41:29.000"
     },
     {
      "campaign_name": "ofm-master-cleaning-supplies-bathroom-cleaner",
@@ -537,7 +537,7 @@
      "page": "/promotions/",
      "placement": "Promotion_Campaign",
      "position": 22,
-     "updated_at": "2027-01-01T02:43:46.000"
+     "updated_at": "2027-01-02T02:41:29.000"
     },
     {
      "campaign_name": "ofm-master-cleaning-supplies-car-washing",
@@ -548,7 +548,7 @@
      "page": "/promotions/",
      "placement": "Promotion_Campaign",
      "position": 23,
-     "updated_at": "2027-01-01T02:43:46.000"
+     "updated_at": "2027-01-02T02:41:29.000"
     },
     {
      "campaign_name": "ofm-master-cleaning-supplies-bin",
@@ -559,7 +559,7 @@
      "page": "/promotions/",
      "placement": "Promotion_Campaign",
      "position": 24,
-     "updated_at": "2027-01-01T02:43:46.000"
+     "updated_at": "2027-01-02T02:41:29.000"
     },
     {
      "campaign_name": "ofm-master-cleaning-supplies-tissue-box",
@@ -570,7 +570,7 @@
      "page": "/promotions/",
      "placement": "Promotion_Campaign",
      "position": 25,
-     "updated_at": "2027-01-01T02:43:46.000"
+     "updated_at": "2027-01-02T02:41:29.000"
     },
     {
      "campaign_name": "ofm-master-cleaning-supplies-insecticide",
@@ -581,7 +581,7 @@
      "page": "/promotions/",
      "placement": "Promotion_Campaign",
      "position": 26,
-     "updated_at": "2027-01-01T02:43:46.000"
+     "updated_at": "2027-01-02T02:41:29.000"
     },
     {
      "campaign_name": "ofm-master-cleaning-supplies-cleaning-equipment",
@@ -592,7 +592,7 @@
      "page": "/promotions/",
      "placement": "Promotion_Campaign",
      "position": 27,
-     "updated_at": "2027-01-01T02:43:46.000"
+     "updated_at": "2027-01-02T02:41:29.000"
     },
     {
      "campaign_name": "ofm-master-cleaning-supplies-hand-washing",
@@ -603,7 +603,7 @@
      "page": "/promotions/",
      "placement": "Promotion_Campaign",
      "position": 28,
-     "updated_at": "2027-01-01T02:43:46.000"
+     "updated_at": "2027-01-02T02:41:29.000"
     },
     {
      "campaign_name": "ofm-master-cleaning-supplies-alcohol-gel-spray",
@@ -614,7 +614,7 @@
      "page": "/promotions/",
      "placement": "Promotion_Campaign",
      "position": 29,
-     "updated_at": "2027-01-01T02:43:46.000"
+     "updated_at": "2027-01-02T02:41:29.000"
     },
     {
      "campaign_name": "ofm-master-cleaning-supplies-dishwashing",
@@ -625,7 +625,7 @@
      "page": "/promotions/",
      "placement": "Promotion_Campaign",
      "position": 30,
-     "updated_at": "2027-01-01T02:43:46.000"
+     "updated_at": "2027-01-02T02:41:29.000"
     },
     {
      "campaign_name": "ofm-master-cleaning-supplies-laundry",
@@ -636,7 +636,7 @@
      "page": "/promotions/",
      "placement": "Promotion_Campaign",
      "position": 31,
-     "updated_at": "2027-01-01T02:43:46.000"
+     "updated_at": "2027-01-02T02:41:29.000"
     },
     {
      "campaign_name": "ofm-master-cleaning-supplies-cleaning",
@@ -647,7 +647,7 @@
      "page": "/promotions/",
      "placement": "Promotion_Campaign",
      "position": 32,
-     "updated_at": "2027-01-01T02:43:46.000"
+     "updated_at": "2027-01-02T02:41:29.000"
     },
     {
      "campaign_name": "biz-solution-working-meeting-solution",
@@ -658,7 +658,7 @@
      "page": "/promotions/",
      "placement": "Promotion_Campaign",
      "position": 33,
-     "updated_at": "2027-01-01T02:43:46.000"
+     "updated_at": "2027-01-02T02:41:29.000"
     },
     {
      "campaign_name": "biz-solution-restaurant-solution",
@@ -669,7 +669,7 @@
      "page": "/promotions/",
      "placement": "Promotion_Campaign",
      "position": 34,
-     "updated_at": "2027-01-01T02:43:46.000"
+     "updated_at": "2027-01-02T02:41:29.000"
     },
     {
      "campaign_name": "biz-solution-retail-solution",
@@ -680,7 +680,7 @@
      "page": "/promotions/",
      "placement": "Promotion_Campaign",
      "position": 35,
-     "updated_at": "2027-01-01T02:43:46.000"
+     "updated_at": "2027-01-02T02:41:29.000"
     },
     {
      "campaign_name": "printer-solution-ict-printer-2025",
@@ -691,7 +691,7 @@
      "page": "/promotions/",
      "placement": "Promotion_Campaign",
      "position": 36,
-     "updated_at": "2027-01-01T02:43:46.000"
+     "updated_at": "2027-01-02T02:41:29.000"
     },
     {
      "campaign_name": "printer-solution-eco-printer-2025",
@@ -702,7 +702,7 @@
      "page": "/promotions/",
      "placement": "Promotion_Campaign",
      "position": 37,
-     "updated_at": "2027-01-01T02:43:46.000"
+     "updated_at": "2027-01-02T02:41:29.000"
     },
     {
      "campaign_name": "scotch-brite-official-store-clean-the-bathroom",
@@ -713,7 +713,7 @@
      "page": "/promotions/",
      "placement": "Promotion_Campaign",
      "position": 38,
-     "updated_at": "2027-01-01T02:43:46.000"
+     "updated_at": "2027-01-02T02:41:29.000"
     },
     {
      "campaign_name": "os-green-eco-writing",
@@ -724,7 +724,7 @@
      "page": "/promotions/",
      "placement": "Promotion_Campaign",
      "position": 39,
-     "updated_at": "2027-01-01T02:43:46.000"
+     "updated_at": "2027-01-02T02:41:29.000"
     },
     {
      "campaign_name": "fs-save-pack-storage",
@@ -735,7 +735,7 @@
      "page": "/promotions/",
      "placement": "Promotion_Campaign",
      "position": 40,
-     "updated_at": "2027-01-01T02:43:46.000"
+     "updated_at": "2027-01-02T02:41:29.000"
     },
     {
      "campaign_name": "go-wholesale-x-ofm-office-furniture",
@@ -746,7 +746,7 @@
      "page": "/promotions/",
      "placement": "Promotion_Campaign",
      "position": 41,
-     "updated_at": "2027-01-01T02:43:46.000"
+     "updated_at": "2027-01-02T02:41:29.000"
     },
     {
      "campaign_name": "go-wholesale-x-ofm-neocal-brand",
@@ -757,7 +757,7 @@
      "page": "/promotions/",
      "placement": "Promotion_Campaign",
      "position": 42,
-     "updated_at": "2027-01-01T02:43:46.000"
+     "updated_at": "2027-01-02T02:41:29.000"
     },
     {
      "campaign_name": "go-wholesale-x-ofm-shop-equipment-for-business",
@@ -768,7 +768,7 @@
      "page": "/promotions/",
      "placement": "Promotion_Campaign",
      "position": 43,
-     "updated_at": "2027-01-01T02:43:46.000"
+     "updated_at": "2027-01-02T02:41:29.000"
     },
     {
      "campaign_name": "monthly-mail-onten-brand",
@@ -779,7 +779,7 @@
      "page": "/promotions/",
      "placement": "Promotion_Campaign",
      "position": 44,
-     "updated_at": "2027-01-01T02:43:46.000"
+     "updated_at": "2027-01-02T02:41:29.000"
     },
     {
      "campaign_name": "flood-essential-items-cleaning-1-31aug26",
@@ -790,31 +790,7 @@
      "page": "/promotions/",
      "placement": "Promotion_Campaign",
      "position": 45,
-     "updated_at": "2027-01-01T02:43:46.000"
-    },
-    {
-     "campaign_name": "fs-horeca-snacks-drinks-1-31dec26",
-     "category": "flash-sale",
-     "end_date": "2026-12-31T23:59:59.000",
-     "id": "promo_6adba27bad",
-     "image_url": "https://ofm-cdn0.ofm.co.th/campaign/6b05315d5266d6ee119015a2/headbanner-1-fs-horeca-all-1-31dec26.jpg",
-     "link_url": "https://www.ofm.co.th/promotions/fs-horeca-snacks-drinks-1-31dec26",
-     "page": "/promotions/",
-     "placement": "Promotion_Campaign",
-     "position": 46,
-     "updated_at": "2027-01-01T02:43:46.000"
-    },
-    {
-     "campaign_name": "ft-hamper-all-1-31dec26",
-     "category": "festival",
-     "end_date": "2026-12-11T23:59:59.000",
-     "id": "promo_101254a6e4",
-     "image_url": "https://ofm-cdn0.ofm.co.th/campaign/6b0ceaf83b4d1b20780d8481/hamperheadbanner-up11dec26.jpg",
-     "link_url": "https://www.ofm.co.th/promotions/ft-hamper-all-1-31dec26",
-     "page": "/promotions/",
-     "placement": "Promotion_Campaign",
-     "position": 47,
-     "updated_at": "2027-01-01T02:43:46.000"
+     "updated_at": "2027-01-02T02:41:29.000"
     },
     {
      "campaign_name": "external-receipt-coupon ",
@@ -824,8 +800,8 @@
      "link_url": "https://www.ofm.co.th/promotions/external-receipt-coupon ",
      "page": "/promotions/",
      "placement": "Promotion_Campaign",
-     "position": 48,
-     "updated_at": "2027-01-01T02:43:46.000"
+     "position": 46,
+     "updated_at": "2027-01-02T02:41:29.000"
     },
     {
      "campaign_name": "cl-cleaning-hands-wash-1-31jan27",
@@ -835,8 +811,8 @@
      "link_url": "https://www.ofm.co.th/promotions/cl-cleaning-hands-wash-1-31jan27",
      "page": "/promotions/",
      "placement": "Promotion_Campaign",
-     "position": 49,
-     "updated_at": "2027-01-01T02:43:46.000"
+     "position": 47,
+     "updated_at": "2027-01-02T02:41:29.000"
     },
     {
      "campaign_name": "pi-printer-ink-toner-canon-1-31jan27",
@@ -846,8 +822,8 @@
      "link_url": "https://www.ofm.co.th/promotions/pi-printer-ink-toner-canon-1-31jan27",
      "page": "/promotions/",
      "placement": "Promotion_Campaign",
-     "position": 50,
-     "updated_at": "2027-01-01T02:43:46.000"
+     "position": 48,
+     "updated_at": "2027-01-02T02:41:29.000"
     },
     {
      "campaign_name": "pi-printer-ink-toner-brother-1-31jan27",
@@ -857,8 +833,8 @@
      "link_url": "https://www.ofm.co.th/promotions/pi-printer-ink-toner-brother-1-31jan27",
      "page": "/promotions/",
      "placement": "Promotion_Campaign",
-     "position": 51,
-     "updated_at": "2027-01-01T02:43:46.000"
+     "position": 49,
+     "updated_at": "2027-01-02T02:41:29.000"
     },
     {
      "campaign_name": "it-com-acc-ups-1-31jan27",
@@ -869,8 +845,8 @@
      "link_url": "https://www.ofm.co.th/promotions/it-com-acc-ups-1-31jan27",
      "page": "/promotions/",
      "placement": "Promotion_Campaign",
-     "position": 52,
-     "updated_at": "2027-01-01T02:43:46.000"
+     "position": 50,
+     "updated_at": "2027-01-02T02:41:29.000"
     },
     {
      "campaign_name": "fs-small-app-all-1-31jan27",
@@ -880,8 +856,8 @@
      "link_url": "https://www.ofm.co.th/promotions/fs-small-app-all-1-31jan27",
      "page": "/promotions/",
      "placement": "Promotion_Campaign",
-     "position": 53,
-     "updated_at": "2027-01-01T02:43:46.000"
+     "position": 51,
+     "updated_at": "2027-01-02T02:41:29.000"
     },
     {
      "campaign_name": "pi-printer-ink-toner-epson-1-31jan27",
@@ -891,8 +867,8 @@
      "link_url": "https://www.ofm.co.th/promotions/pi-printer-ink-toner-epson-1-31jan27",
      "page": "/promotions/",
      "placement": "Promotion_Campaign",
-     "position": 54,
-     "updated_at": "2027-01-01T02:43:46.000"
+     "position": 52,
+     "updated_at": "2027-01-02T02:41:29.000"
     },
     {
      "campaign_name": "os-oa-office-retail-1-31jan27",
@@ -902,8 +878,8 @@
      "link_url": "https://www.ofm.co.th/promotions/os-oa-office-retail-1-31jan27",
      "page": "/promotions/",
      "placement": "Promotion_Campaign",
-     "position": 55,
-     "updated_at": "2027-01-01T02:43:46.000"
+     "position": 53,
+     "updated_at": "2027-01-02T02:41:29.000"
     },
     {
      "campaign_name": "os-oa-double-a-batteries-1-31jan27",
@@ -913,8 +889,8 @@
      "link_url": "https://www.ofm.co.th/promotions/os-oa-double-a-batteries-1-31jan27",
      "page": "/promotions/",
      "placement": "Promotion_Campaign",
-     "position": 56,
-     "updated_at": "2027-01-01T02:43:46.000"
+     "position": 54,
+     "updated_at": "2027-01-02T02:41:29.000"
     },
     {
      "campaign_name": "pi-printer-ink-toner-hp-toner-discount100-1-31jan27",
@@ -924,8 +900,8 @@
      "link_url": "https://www.ofm.co.th/promotions/pi-printer-ink-toner-hp-toner-discount100-1-31jan27",
      "page": "/promotions/",
      "placement": "Promotion_Campaign",
-     "position": 57,
-     "updated_at": "2027-01-01T02:43:46.000"
+     "position": 55,
+     "updated_at": "2027-01-02T02:41:29.000"
     },
     {
      "campaign_name": "cl-cleaning-one-1-31jan27",
@@ -935,8 +911,8 @@
      "link_url": "https://www.ofm.co.th/promotions/cl-cleaning-one-1-31jan27",
      "page": "/promotions/",
      "placement": "Promotion_Campaign",
-     "position": 58,
-     "updated_at": "2027-01-01T02:43:46.000"
+     "position": 56,
+     "updated_at": "2027-01-02T02:41:29.000"
     },
     {
      "campaign_name": "os-oa-tape-labeling-machine-1-31jan27",
@@ -947,8 +923,8 @@
      "link_url": "https://www.ofm.co.th/promotions/os-oa-tape-labeling-machine-1-31jan27",
      "page": "/promotions/",
      "placement": "Promotion_Campaign",
-     "position": 59,
-     "updated_at": "2027-01-01T02:43:46.000"
+     "position": 57,
+     "updated_at": "2027-01-02T02:41:29.000"
     },
     {
      "campaign_name": "os-office-supplies-cutter-blades-staples-1-31jan27",
@@ -958,8 +934,8 @@
      "link_url": "https://www.ofm.co.th/promotions/os-office-supplies-cutter-blades-staples-1-31jan27",
      "page": "/promotions/",
      "placement": "Promotion_Campaign",
-     "position": 60,
-     "updated_at": "2027-01-01T02:43:46.000"
+     "position": 58,
+     "updated_at": "2027-01-02T02:41:29.000"
     },
     {
      "campaign_name": "os-one-oa-1-31jan27",
@@ -970,8 +946,8 @@
      "link_url": "https://www.ofm.co.th/promotions/os-one-oa-1-31jan27",
      "page": "/promotions/",
      "placement": "Promotion_Campaign",
-     "position": 61,
-     "updated_at": "2027-01-01T02:43:46.000"
+     "position": 59,
+     "updated_at": "2027-01-02T02:41:29.000"
     },
     {
      "campaign_name": "fn-furniture-office-desk-1-31jan27",
@@ -981,8 +957,8 @@
      "link_url": "https://www.ofm.co.th/promotions/fn-furniture-office-desk-1-31jan27",
      "page": "/promotions/",
      "placement": "Promotion_Campaign",
-     "position": 62,
-     "updated_at": "2027-01-01T02:43:46.000"
+     "position": 60,
+     "updated_at": "2027-01-02T02:41:29.000"
     },
     {
      "campaign_name": "os-office-supplies-tape-glue-1-31jan27",
@@ -992,8 +968,8 @@
      "link_url": "https://www.ofm.co.th/promotions/os-office-supplies-tape-glue-1-31jan27",
      "page": "/promotions/",
      "placement": "Promotion_Campaign",
-     "position": 63,
-     "updated_at": "2027-01-01T02:43:46.000"
+     "position": 61,
+     "updated_at": "2027-01-02T02:41:29.000"
     },
     {
      "campaign_name": "os-writing-color-arts-1-31jan27",
@@ -1003,8 +979,8 @@
      "link_url": "https://www.ofm.co.th/promotions/os-writing-color-arts-1-31jan27",
      "page": "/promotions/",
      "placement": "Promotion_Campaign",
-     "position": 64,
-     "updated_at": "2027-01-01T02:43:46.000"
+     "position": 62,
+     "updated_at": "2027-01-02T02:41:29.000"
     },
     {
      "campaign_name": "fs-food-pack-1-31jan27",
@@ -1014,8 +990,8 @@
      "link_url": "https://www.ofm.co.th/promotions/fs-food-pack-1-31jan27",
      "page": "/promotions/",
      "placement": "Promotion_Campaign",
-     "position": 65,
-     "updated_at": "2027-01-01T02:43:46.000"
+     "position": 63,
+     "updated_at": "2027-01-02T02:41:29.000"
     },
     {
      "campaign_name": "fn-furniture-folding-table-1-31jan27",
@@ -1025,8 +1001,8 @@
      "link_url": "https://www.ofm.co.th/promotions/fn-furniture-folding-table-1-31jan27",
      "page": "/promotions/",
      "placement": "Promotion_Campaign",
-     "position": 66,
-     "updated_at": "2027-01-01T02:43:46.000"
+     "position": 64,
+     "updated_at": "2027-01-02T02:41:29.000"
     },
     {
      "campaign_name": "fn-furniture-safe-1-31jan27",
@@ -1036,8 +1012,8 @@
      "link_url": "https://www.ofm.co.th/promotions/fn-furniture-safe-1-31jan27",
      "page": "/promotions/",
      "placement": "Promotion_Campaign",
-     "position": 67,
-     "updated_at": "2027-01-01T02:43:46.000"
+     "position": 65,
+     "updated_at": "2027-01-02T02:41:29.000"
     },
     {
      "campaign_name": "fs-nestle-1-31jan27",
@@ -1048,8 +1024,8 @@
      "link_url": "https://www.ofm.co.th/promotions/fs-nestle-1-31jan27",
      "page": "/promotions/",
      "placement": "Promotion_Campaign",
-     "position": 68,
-     "updated_at": "2027-01-01T02:43:46.000"
+     "position": 66,
+     "updated_at": "2027-01-02T02:41:29.000"
     },
     {
      "campaign_name": "ofm-thai-save-thai-23dec26-31jan27",
@@ -1060,8 +1036,8 @@
      "link_url": "https://www.ofm.co.th/promotions/ofm-thai-save-thai-23dec26-31jan27",
      "page": "/promotions/",
      "placement": "Promotion_Campaign",
-     "position": 69,
-     "updated_at": "2027-01-01T02:43:46.000"
+     "position": 67,
+     "updated_at": "2027-01-02T02:41:29.000"
     },
     {
      "campaign_name": "top100-best-seller",
@@ -1071,8 +1047,8 @@
      "link_url": "https://www.ofm.co.th/promotions/top100-best-seller",
      "page": "/promotions/",
      "placement": "Promotion_Campaign",
-     "position": 70,
-     "updated_at": "2027-01-01T02:43:46.000"
+     "position": 68,
+     "updated_at": "2027-01-02T02:41:29.000"
     }
    ],
    "label": "promotions",
@@ -1089,7 +1065,7 @@
      "page": "/activity/promotion-crm-inactive-company",
      "placement": "Page_Banner",
      "position": 1,
-     "updated_at": "2027-01-01T02:43:46.000"
+     "updated_at": "2027-01-02T02:41:29.000"
     }
    ],
    "label": "crm-inactive-company",
@@ -1106,7 +1082,7 @@
      "page": "/activity/promotion-crm-expired-company",
      "placement": "Page_Banner",
      "position": 1,
-     "updated_at": "2027-01-01T02:43:46.000"
+     "updated_at": "2027-01-02T02:41:29.000"
     }
    ],
    "label": "crm-expired-company",
@@ -1115,64 +1091,64 @@
   {
    "items": [
     {
-     "campaign_name": "Category-Campaign_shih-tzu-70g-80g_cat-banner_PP_1_1-31jan27",
-     "category": "paper",
-     "end_date": "2027-01-31T23:59:59.000",
-     "id": "p2a1a9d64_category_banner_1",
-     "image_url": "https://ofm-cdn0.ofm.co.th/banner/category/6b2e1a520854820f6e3d20ea/shih-tzu-70g-80gcat-bannerpp11-31jan27.jpg",
-     "link_url": "https://www.ofm.co.th/promotions/pp-paper-shih-tzu-70g-80g-1-31jan27",
-     "page": "/category/กระดาษ",
-     "placement": "Category_Banner",
-     "position": 1,
-     "updated_at": "2027-01-01T02:43:46.000"
-    },
-    {
-     "campaign_name": "Category-Campaign_idea-mgw-70g-80g_cat-banner_PP_2_1-31jan27",
-     "category": "paper",
-     "end_date": "2027-01-31T23:59:59.000",
-     "id": "p2a1a9d64_category_banner_2",
-     "image_url": "https://ofm-cdn0.ofm.co.th/banner/category/6b2e1ab73112f4bfe129ade8/idea-mgw-70g-80gcat-bannerpp21-31jan27.jpg",
-     "link_url": "https://www.ofm.co.th/promotions/pp-paper-idea-mgw-70g-80g-1-31jan27",
-     "page": "/category/กระดาษ",
-     "placement": "Category_Banner",
-     "position": 2,
-     "updated_at": "2027-01-01T02:43:46.000"
-    },
-    {
      "campaign_name": "Category-Campaign_paper-one70g-80g_main_PP_1_1-31jan27",
      "category": "paper",
      "end_date": "2027-01-31T23:59:59.000",
-     "id": "p2a1a9d64_category_main_3",
+     "id": "p2a1a9d64_category_main_1",
      "image_url": "https://ofm-cdn0.ofm.co.th/banner/category/6b2e18370854820f6e3d20e8/paper-one70g-80gmainpp11-31jan27.jpg",
      "link_url": "https://www.ofm.co.th/promotions/pp-paper-one-70g-80g-1-31jan27",
      "page": "/category/กระดาษ",
      "placement": "Category_Main",
-     "position": 3,
-     "updated_at": "2027-01-01T02:43:46.000"
-    },
-    {
-     "campaign_name": "Category-Campaign_one-green-70g-80g_cat-banner_PP_3_1-31jan27",
-     "category": "paper",
-     "end_date": "2027-01-31T23:59:59.000",
-     "id": "p2a1a9d64_category_banner_4",
-     "image_url": "https://ofm-cdn0.ofm.co.th/banner/category/6b2e1b27cc02e0b20b928590/re-one-green-70g-80gcat-bannerpp31-31jan27.jpg",
-     "link_url": "https://www.ofm.co.th/promotions/pp-paper-one-green-70g-80g-1-31jan27",
-     "page": "/category/กระดาษ",
-     "placement": "Category_Banner",
-     "position": 4,
-     "updated_at": "2027-01-01T02:43:46.000"
+     "position": 1,
+     "updated_at": "2027-01-02T02:41:29.000"
     },
     {
      "campaign_name": "Category-Campaign_double-a-80g_main_PP_2_1-31jan27",
      "category": "paper",
      "end_date": "2027-01-31T23:59:59.000",
-     "id": "p2a1a9d64_category_main_5",
+     "id": "p2a1a9d64_category_main_2",
      "image_url": "https://ofm-cdn0.ofm.co.th/banner/category/6b2e19b3cc02e0b20b92858e/double-a-80gmainpp21-31jan27.jpg",
      "link_url": "https://www.ofm.co.th/promotions/pp-paper-double-a-80g-1-31jan27",
      "page": "/category/กระดาษ",
      "placement": "Category_Main",
+     "position": 2,
+     "updated_at": "2027-01-02T02:41:29.000"
+    },
+    {
+     "campaign_name": "Category-Campaign_shih-tzu-70g-80g_cat-banner_PP_1_1-31jan27",
+     "category": "paper",
+     "end_date": "2027-01-31T23:59:59.000",
+     "id": "p2a1a9d64_category_banner_3",
+     "image_url": "https://ofm-cdn0.ofm.co.th/banner/category/6b2e1a520854820f6e3d20ea/shih-tzu-70g-80gcat-bannerpp11-31jan27.jpg",
+     "link_url": "https://www.ofm.co.th/promotions/pp-paper-shih-tzu-70g-80g-1-31jan27",
+     "page": "/category/กระดาษ",
+     "placement": "Category_Banner",
+     "position": 3,
+     "updated_at": "2027-01-02T02:41:29.000"
+    },
+    {
+     "campaign_name": "Category-Campaign_idea-mgw-70g-80g_cat-banner_PP_2_1-31jan27",
+     "category": "paper",
+     "end_date": "2027-01-31T23:59:59.000",
+     "id": "p2a1a9d64_category_banner_4",
+     "image_url": "https://ofm-cdn0.ofm.co.th/banner/category/6b2e1ab73112f4bfe129ade8/idea-mgw-70g-80gcat-bannerpp21-31jan27.jpg",
+     "link_url": "https://www.ofm.co.th/promotions/pp-paper-idea-mgw-70g-80g-1-31jan27",
+     "page": "/category/กระดาษ",
+     "placement": "Category_Banner",
+     "position": 4,
+     "updated_at": "2027-01-02T02:41:29.000"
+    },
+    {
+     "campaign_name": "Category-Campaign_one-green-70g-80g_cat-banner_PP_3_1-31jan27",
+     "category": "paper",
+     "end_date": "2027-01-31T23:59:59.000",
+     "id": "p2a1a9d64_category_banner_5",
+     "image_url": "https://ofm-cdn0.ofm.co.th/banner/category/6b2e1b27cc02e0b20b928590/re-one-green-70g-80gcat-bannerpp31-31jan27.jpg",
+     "link_url": "https://www.ofm.co.th/promotions/pp-paper-one-green-70g-80g-1-31jan27",
+     "page": "/category/กระดาษ",
+     "placement": "Category_Banner",
      "position": 5,
-     "updated_at": "2027-01-01T02:43:46.000"
+     "updated_at": "2027-01-02T02:41:29.000"
     }
    ],
    "label": "กระดาษ",
@@ -1190,7 +1166,7 @@
      "page": "/category/อุปกรณ์และเครื่องใช้สำนักงาน",
      "placement": "Category_Main",
      "position": 1,
-     "updated_at": "2027-01-01T02:43:46.000"
+     "updated_at": "2027-01-02T02:41:29.000"
     },
     {
      "campaign_name": "Category-Campaign_tape-glue_cat-banner_OS_1_1-31jan27",
@@ -1202,7 +1178,7 @@
      "page": "/category/อุปกรณ์และเครื่องใช้สำนักงาน",
      "placement": "Category_Banner",
      "position": 2,
-     "updated_at": "2027-01-01T02:43:46.000"
+     "updated_at": "2027-01-02T02:41:29.000"
     },
     {
      "campaign_name": "Category-Campaign_office-stationery_cat-banner_OS_2_1-31jan27",
@@ -1214,7 +1190,7 @@
      "page": "/category/อุปกรณ์และเครื่องใช้สำนักงาน",
      "placement": "Category_Banner",
      "position": 3,
-     "updated_at": "2027-01-01T02:43:46.000"
+     "updated_at": "2027-01-02T02:41:29.000"
     },
     {
      "campaign_name": "Category-Campaign_marker_cat-banner_OS_3_1-31jan27",
@@ -1226,7 +1202,7 @@
      "page": "/category/อุปกรณ์และเครื่องใช้สำนักงาน",
      "placement": "Category_Banner",
      "position": 4,
-     "updated_at": "2027-01-01T02:43:46.000"
+     "updated_at": "2027-01-02T02:41:29.000"
     }
    ],
    "label": "อุปกรณ์และเครื่องใช้สำนักงาน",
@@ -1244,31 +1220,31 @@
      "page": "/category/ปริ้นเตอร์และหมึกพิมพ์",
      "placement": "Category_Main",
      "position": 1,
-     "updated_at": "2027-01-01T02:43:46.000"
-    },
-    {
-     "campaign_name": "Category-Campaign_brother-tn1000_main_PI_2_1-31jan27",
-     "category": "",
-     "end_date": "2027-01-31T23:59:59.000",
-     "id": "p1a6f72cf_category_main_2",
-     "image_url": "https://ofm-cdn0.ofm.co.th/banner/category/6b2b7235193901aa9c48f581/brother-tn1000mainpi21-31jan27.jpg",
-     "link_url": "https://www.ofm.co.th/product/%E0%B8%95%E0%B8%A5%E0%B8%B1%E0%B8%9A%E0%B8%AB%E0%B8%A1%E0%B8%B6%E0%B8%81%E0%B9%82%E0%B8%97%E0%B8%99%E0%B9%80%E0%B8%99%E0%B8%AD%E0%B8%A3%E0%B9%8C-%E0%B8%94%E0%B8%B3-brother-tn-1000-p.4002338",
-     "page": "/category/ปริ้นเตอร์และหมึกพิมพ์",
-     "placement": "Category_Main",
-     "position": 2,
-     "updated_at": "2027-01-01T02:43:46.000"
+     "updated_at": "2027-01-02T02:41:29.000"
     },
     {
      "campaign_name": "Category-Campaign_tape-labeling-machine_main_PI_3_1-31jan27",
      "category": "office-supplies",
      "end_date": "2027-01-31T23:59:59.000",
-     "id": "p1a6f72cf_category_main_3",
+     "id": "p1a6f72cf_category_main_2",
      "image_url": "https://ofm-cdn0.ofm.co.th/banner/category/6b2de9ae654cc3fc33da50bc/tape-labeling-machinemainpi31-31jan27.jpg",
      "link_url": "https://www.ofm.co.th/promotions/os-oa-tape-labeling-machine-1-31jan27",
      "page": "/category/ปริ้นเตอร์และหมึกพิมพ์",
      "placement": "Category_Main",
+     "position": 2,
+     "updated_at": "2027-01-02T02:41:29.000"
+    },
+    {
+     "campaign_name": "Category-Campaign_brother-tn1000_main_PI_2_1-31jan27",
+     "category": "",
+     "end_date": "2027-01-31T23:59:59.000",
+     "id": "p1a6f72cf_category_main_3",
+     "image_url": "https://ofm-cdn0.ofm.co.th/banner/category/6b2b7235193901aa9c48f581/brother-tn1000mainpi21-31jan27.jpg",
+     "link_url": "https://www.ofm.co.th/product/%E0%B8%95%E0%B8%A5%E0%B8%B1%E0%B8%9A%E0%B8%AB%E0%B8%A1%E0%B8%B6%E0%B8%81%E0%B9%82%E0%B8%97%E0%B8%99%E0%B9%80%E0%B8%99%E0%B8%AD%E0%B8%A3%E0%B9%8C-%E0%B8%94%E0%B8%B3-brother-tn-1000-p.4002338",
+     "page": "/category/ปริ้นเตอร์และหมึกพิมพ์",
+     "placement": "Category_Main",
      "position": 3,
-     "updated_at": "2027-01-01T02:43:46.000"
+     "updated_at": "2027-01-02T02:41:29.000"
     }
    ],
    "label": "ปริ้นเตอร์และหมึกพิมพ์",
@@ -1286,7 +1262,7 @@
      "page": "/category/อุปกรณ์ทำความสะอาด",
      "placement": "Category_Main",
      "position": 1,
-     "updated_at": "2027-01-01T02:43:46.000"
+     "updated_at": "2027-01-02T02:41:29.000"
     }
    ],
    "label": "อุปกรณ์ทำความสะอาด",
@@ -1304,7 +1280,7 @@
      "page": "/category/ไอที-and-แก็ทเจ็ด",
      "placement": "Category_Main",
      "position": 1,
-     "updated_at": "2027-01-01T02:43:46.000"
+     "updated_at": "2027-01-02T02:41:29.000"
     }
    ],
    "label": "ไอที-and-แก็ทเจ็ด",
@@ -1313,28 +1289,28 @@
   {
    "items": [
     {
-     "campaign_name": "Category-Campaign_food-pack_cat-banner_FS_1_1-31jan27",
-     "category": "flash-sale",
-     "end_date": "2027-01-31T23:59:59.000",
-     "id": "pa4ba5cd1_category_banner_1",
-     "image_url": "https://ofm-cdn0.ofm.co.th/banner/category/6b311396de690eb249a6a253/food-packcat-bannerfs11-31jan27.jpg",
-     "link_url": "https://www.ofm.co.th/promotions/fs-food-pack-1-31jan27",
-     "page": "/category/ครัวและเครื่องใช้",
-     "placement": "Category_Banner",
-     "position": 1,
-     "updated_at": "2027-01-01T02:43:46.000"
-    },
-    {
      "campaign_name": "Category-Campaign_nestle_main_FS_1_1-31jan27",
      "category": "flash-sale",
      "end_date": "2027-01-31T23:59:59.000",
-     "id": "pa4ba5cd1_category_main_2",
+     "id": "pa4ba5cd1_category_main_1",
      "image_url": "https://ofm-cdn0.ofm.co.th/banner/category/6b3112a3b71ae4e4f96fdf93/nestlemainfs11-31jan27.jpg",
      "link_url": "https://www.ofm.co.th/promotions/fs-nestle-1-31jan27",
      "page": "/category/ครัวและเครื่องใช้",
      "placement": "Category_Main",
+     "position": 1,
+     "updated_at": "2027-01-02T02:41:29.000"
+    },
+    {
+     "campaign_name": "Category-Campaign_food-pack_cat-banner_FS_1_1-31jan27",
+     "category": "flash-sale",
+     "end_date": "2027-01-31T23:59:59.000",
+     "id": "pa4ba5cd1_category_banner_2",
+     "image_url": "https://ofm-cdn0.ofm.co.th/banner/category/6b311396de690eb249a6a253/food-packcat-bannerfs11-31jan27.jpg",
+     "link_url": "https://www.ofm.co.th/promotions/fs-food-pack-1-31jan27",
+     "page": "/category/ครัวและเครื่องใช้",
+     "placement": "Category_Banner",
      "position": 2,
-     "updated_at": "2027-01-01T02:43:46.000"
+     "updated_at": "2027-01-02T02:41:29.000"
     }
    ],
    "label": "ครัวและเครื่องใช้",
@@ -1352,7 +1328,7 @@
      "page": "/category/เฟอร์นิเจอร์",
      "placement": "Category_Main",
      "position": 1,
-     "updated_at": "2027-01-01T02:43:46.000"
+     "updated_at": "2027-01-02T02:41:29.000"
     },
     {
      "campaign_name": "Category-Campaign_laptop-table_main_FN_3_1-31jan27",
@@ -1364,7 +1340,7 @@
      "page": "/category/เฟอร์นิเจอร์",
      "placement": "Category_Main",
      "position": 2,
-     "updated_at": "2027-01-01T02:43:46.000"
+     "updated_at": "2027-01-02T02:41:29.000"
     }
    ],
    "label": "เฟอร์นิเจอร์",
